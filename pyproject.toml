@@ -1,0 +1,12 @@
+[project]
+name = "blive-cli"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "blivedm",
+]
+
+[tool.uv.sources]
+blivedm = { git = "https://github.com/xfgryujk/blivedm.git", rev = "8727ca9f8340e9c1e20e473eb1757bffb56c66f6" }
