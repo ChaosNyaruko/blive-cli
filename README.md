@@ -6,13 +6,7 @@ Simple CLI for reading Bilibili Live danmaku from a room and printing events to 
 
 ## Usage
 
-Default room is `104`:
-
-```bash
-uv run python danmaku.py
-```
-
-Use another room ID or short ID:
+Pass a room ID or short ID:
 
 ```bash
 uv run python danmaku.py 104
@@ -42,13 +36,7 @@ Treat `SESSDATA` like a password. Do not commit it, paste it into chat, or share
 
 ## 中文说明
 
-默认连接直播间 `104`：
-
-```bash
-uv run python danmaku.py
-```
-
-指定其他直播间 ID 或短号：
+传入直播间 ID 或短号：
 
 ```bash
 uv run python danmaku.py 104

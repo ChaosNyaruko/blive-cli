@@ -10,10 +10,6 @@ import aiohttp
 import blivedm
 import blivedm.models.web as web_models
 
-
-DEFAULT_ROOM_ID = 3723130
-
-
 class Handler(blivedm.BaseHandler):
     def _on_heartbeat(
         self,
@@ -68,9 +64,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "room_id",
         type=int,
-        nargs="?",
-        default=DEFAULT_ROOM_ID,
-        help=f"Bilibili live room ID or short ID. Defaults to {DEFAULT_ROOM_ID}.",
+        help="Bilibili live room ID or short ID.",
     )
     parser.add_argument(
         "--sessdata",
